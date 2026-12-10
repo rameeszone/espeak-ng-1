@@ -493,7 +493,7 @@ $textmode
 ✏	blýantur							// [270F] text|emoji
 ✒	svartur pennaoddur						// [2712] text|emoji
 ✔	stórt hakmerki							// [2714] text|emoji
-✖	stórt margföldunar-x						// [2716] text|emoji
+✖	stórt margföldunar-xz						// [2716] text|emoji
 ✝	latneskur kross							// [271D] text|emoji
 ✡	davíðsstjarna							// [2721] text|emoji
 ✨	stjörnur							// [2728]
@@ -615,9 +615,9 @@ $textmode
 🌏	hnöttur sem sýnir Asíu-Ástralíu					// [1F30F]
 🌐	hnöttur sem sýnir lengdarbauga					// [1F310]
 🌑	nýtt tungl							// [1F311]
-🌒	vaxandi tungl (minna en hálft)					// [1F312]
+🌒	vaxzandi tungl (minna en hálft)					// [1F312]
 🌓	fyrsta kvartil tungls						// [1F313]
-🌔	vaxandi tungl (meira en hálft)					// [1F314]
+🌔	vaxzandi tungl (meira en hálft)					// [1F314]
 🌕	fullt tungl							// [1F315]
 🌖	minnkandi tungl (meira en hálft)				// [1F316]
 🌗	síðasta kvartil							// [1F317]
@@ -683,7 +683,7 @@ $textmode
 🍕	pítsusneið							// [1F355]
 🍖	kjöt								// [1F356]
 🍗	kjúklingaleggur							// [1F357]
-🍘	hrísgrjónakex							// [1F358]
+🍘	hrísgrjónakexz							// [1F358]
 🍙	hrísgrjónabolla							// [1F359]
 🍚	soðin hrísgrjón							// [1F35A]
 🍛	hrísgrjón og karrí						// [1F35B]
@@ -708,7 +708,7 @@ $textmode
 🍮	búðingur							// [1F36E]
 🍯	hunang								// [1F36F]
 🍰	kökusneið							// [1F370]
-🍱	bento-box							// [1F371]
+🍱	bento-boxz							// [1F371]
 🍲	pottréttur							// [1F372]
 🍳	steikarpanna							// [1F373]
 🍴	hnífur og gaffall						// [1F374]
@@ -773,7 +773,7 @@ $textmode
 🎴	blómaspil							// [1F3B4]
 🎵	nóta								// [1F3B5]
 🎶	nótur								// [1F3B6]
-🎷	saxófónn							// [1F3B7]
+🎷	saxzófónn							// [1F3B7]
 🎸	gítar								// [1F3B8]
 🎹	píanó								// [1F3B9]
 🎺	trompet								// [1F3BA]
@@ -845,7 +845,7 @@ $textmode
 🏿	húðtegund 6							// [1F3FF]
 🐀	rotta								// [1F400]
 🐁	mús								// [1F401]
-🐂	uxi								// [1F402]
+🐂	uxzi								// [1F402]
 🐃	vatnabuffaló							// [1F403]
 🐄	kýr								// [1F404]
 🐅	tígrisdýr							// [1F405]
@@ -929,7 +929,7 @@ $textmode
 👓	gleraugu							// [1F453]
 👔	hálsbindi							// [1F454]
 👕	stuttermabolur							// [1F455]
-👖	buxur								// [1F456]
+👖	buxzur								// [1F456]
 👗	kjóll								// [1F457]
 👘	kímónó								// [1F458]
 👙	bikíní								// [1F459]
@@ -1067,7 +1067,7 @@ $textmode
 📝	minnismiði							// [1F4DD]
 📞	símtól								// [1F4DE]
 📟	símboði								// [1F4DF]
-📠	fax								// [1F4E0]
+📠	faxz								// [1F4E0]
 📡	gervihnattaloftnet						// [1F4E1]
 📢	Almannavarnahátalari						// [1F4E2]
 📣	gjallarhorn							// [1F4E3]
@@ -1145,7 +1145,7 @@ $textmode
 🔬	smásjá								// [1F52C]
 🔭	sjónauki							// [1F52D]
 🔮	kristalskúla							// [1F52E]
-🔯	sexhyrnd stjarna						// [1F52F]
+🔯	sexzhyrnd stjarna						// [1F52F]
 🔰	græn og gul lauf						// [1F530]
 🔱	þríforkur							// [1F531]
 🔲	svartur ferningslaga hnappur					// [1F532]
@@ -1171,7 +1171,7 @@ $textmode
 🕒	klukkan þrjú							// [1F552]
 🕓	klukkan fjögur							// [1F553]
 🕔	klukkan fimm							// [1F554]
-🕕	klukkan sex							// [1F555]
+🕕	klukkan sexz							// [1F555]
 🕖	klukkan sjö							// [1F556]
 🕗	klukkan átta							// [1F557]
 🕘	klukkan níu							// [1F558]
@@ -1182,7 +1182,7 @@ $textmode
 🕝	hálfþrjú							// [1F55D]
 🕞	hálffjögur							// [1F55E]
 🕟	hálffimm							// [1F55F]
-🕠	hálfsex								// [1F560]
+🕠	hálfsexz								// [1F560]
 🕡	hálfsjö								// [1F561]
 🕢	hálfátta							// [1F562]
 🕣	hálfníu								// [1F563]
@@ -1204,7 +1204,7 @@ $textmode
 🖊	penni								// [1F58A] text|emoji
 🖋	sjálfblekungur							// [1F58B] text|emoji
 🖌	málningarpensill						// [1F58C] text|emoji
-🖍	vaxlitur							// [1F58D] text|emoji
+🖍	vaxzlitur							// [1F58D] text|emoji
 🖐	upprétt hönd með glennta fingur					// [1F590] text|emoji
 🖕	langatöng							// [1F595]
 🖖	vulcan-kveðja							// [1F596]
@@ -1401,6 +1401,7 @@ $textmode
 🛕	hindúahof						// [1F6D5]
 🛖	kofi							// [1F6D6]
 🛗	lyfta							// [1F6D7]
+🛘	skriða							// [1F6D8]
 🛜	þráðlaust						// [1F6DC]
 🛝	rennibraut						// [1F6DD]
 🛞	hjól							// [1F6DE]
@@ -1486,7 +1487,7 @@ $textmode
 🤴	prins								// [1F934]
 🤵	smóking								// [1F935]
 🤶	jólamamma							// [1F936]
-🤷	yppir öxlum							// [1F937]
+🤷	yppir öxzlum							// [1F937]
 🤸	handalaup							// [1F938]
 🤹	boltakast							// [1F939]
 🤺	skylmingar							// [1F93A]
@@ -1503,7 +1504,7 @@ $textmode
 🥇	gullverðlaun							// [1F947]
 🥈	silfurverðlaun							// [1F948]
 🥉	bronsverðlaun							// [1F949]
-🥊	boxhanski							// [1F94A]
+🥊	boxzhanski							// [1F94A]
 🥋	bardagabúningur							// [1F94B]
 🥌	krullusteinn							// [1F94C]
 🥍	háfleikur						// [1F94D]
@@ -1526,7 +1527,7 @@ $textmode
 🥞	pönnukökur							// [1F95E]
 🥟	dumpling							// [1F95F]
 🥠	spádómskaka							// [1F960]
-🥡	takeaway-box							// [1F961]
+🥡	takeaway-boxz							// [1F961]
 🥢	matprjónar							// [1F962]
 🥣	skál og skeið							// [1F963]
 🥤	glas og rör							// [1F964]
@@ -1827,7 +1828,7 @@ $textmode
 🇱🇷	fáni: Líbería							// [1F1F1 1F1F7] LR
 🇱🇸	fáni: Lesótó							// [1F1F1 1F1F8] LS
 🇱🇹	fáni: Litháen							// [1F1F1 1F1F9] LT
-🇱🇺	fáni: Lúxemborg							// [1F1F1 1F1FA] LU
+🇱🇺	fáni: Lúxzemborg							// [1F1F1 1F1FA] LU
 🇱🇻	fáni: Lettland							// [1F1F1 1F1FB] LV
 🇱🇾	fáni: Líbía							// [1F1F1 1F1FE] LY
 🇲🇦	fáni: Marokkó							// [1F1F2 1F1E6] MA
@@ -1850,7 +1851,7 @@ $textmode
 🇲🇺	fáni: Máritíus							// [1F1F2 1F1FA] MU
 🇲🇻	fáni: Maldíveyjar						// [1F1F2 1F1FB] MV
 🇲🇼	fáni: Malaví							// [1F1F2 1F1FC] MW
-🇲🇽	fáni: Mexíkó							// [1F1F2 1F1FD] MX
+🇲🇽	fáni: Mexzíkó							// [1F1F2 1F1FD] MX
 🇲🇾	fáni: Malasía							// [1F1F2 1F1FE] MY
 🇲🇿	fáni: Mósambík							// [1F1F2 1F1FF] MZ
 🇳🇦	fáni: Namibía							// [1F1F3 1F1E6] NA
@@ -1971,8 +1972,8 @@ $textmode
 // 1FA70..1FAFF : Symbols and Pictographs Extended-A
 🩰	balletskór						// [1FA70]
 🩱	sundföt							// [1FA71]
-🩲	nærbuxur						// [1FA72]
-🩳	stuttbuxur						// [1FA73]
+🩲	nærbuxzur						// [1FA72]
+🩳	stuttbuxzur						// [1FA73]
 🩴	sandali með ól						// [1FA74]
 🩵	ljósblátt hjarta					// [1FA75]
 🩶	grátt hjarta						// [1FA76]
@@ -1992,11 +1993,13 @@ $textmode
 🪇	hristur							// [1FA87]
 🪈	flauta							// [1FA88]
 🪉	harpa							// [1FA89]
+🪊	básúna							// [1FA8A]
+🪎	fjársjóðskista						// [1FA8E]
 🪏	skófla							// [1FA8F]
 🪐	pláneta með hringi					// [1FA90]
 🪑	stóll							// [1FA91]
 🪒	rakhnífur						// [1FA92]
-🪓	öxi							// [1FA93]
+🪓	öxzi							// [1FA93]
 🪔	diya-lampi						// [1FA94]
 🪕	banjó							// [1FA95]
 🪖	hermannahjálmur						// [1FA96]
@@ -2048,6 +2051,8 @@ $textmode
 🫄	barnshafandi manneskja					// [1FAC4]
 🫅	manneskja með kórónu					// [1FAC5]
 🫆	fingrafar						// [1FAC6]
+🫈	loðin skepna						// [1FAC8]
+🫍	háhyrningur						// [1FACD]
 🫎	elgur							// [1FACE]
 🫏	asni							// [1FACF]
 🫐	bláber							// [1FAD0]
@@ -2074,6 +2079,8 @@ $textmode
 🫧	loftbólur						// [1FAE7]
 🫨	skjálfandi andlit					// [1FAE8]
 🫩	andlit með poka undir augum				// [1FAE9]
+🫪	afmyndað andlit						// [1FAEA]
+🫯	rifrildisský						// [1FAEF]
 🫰	hendi með vísifingur og þumal í kross			// [1FAF0]
 🫱	hendi hægra megin					// [1FAF1]
 🫲	hendi vinstra megin					// [1FAF2]
@@ -2098,7 +2105,7 @@ $textmode
 🐈‍⬛	svartur köttur						// [1F408 200D 2B1B]
 🐕‍🦺	þjónustuhundur						// [1F415 200D 1F9BA]
 🐦‍⬛	svartur fugl						// [1F426 200D 2B1B]
-🐦‍🔥	fönix							// [1F426 200D 1F525]
+🐦‍🔥	fönixz							// [1F426 200D 1F525]
 🐻‍❄	ísbjörn							// [1F43B 200D 2744]
 👨‍🍼	karl að gefa barni					// [1F468 200D 1F37C]
 👨‍🦯	maður með blindrastaf					// [1F468 200D 1F9AF]
@@ -2342,8 +2349,8 @@ $textmode
 🙎‍♂	maður í fýlu						// [1F64E 200D 2642]
 🤦‍♀	kona með hönd fyrir andlit				// [1F926 200D 2640]
 🤦‍♂	maður með hönd fyrir andlit				// [1F926 200D 2642]
-🤷‍♀	kona yppir öxlum					// [1F937 200D 2640]
-🤷‍♂	maður yppir öxlum					// [1F937 200D 2642]
+🤷‍♀	kona yppir öxzlum					// [1F937 200D 2640]
+🤷‍♂	maður yppir öxzlum					// [1F937 200D 2642]
 
 // Emoji ZWJ Sequence: Other
 

@@ -57,6 +57,14 @@
       ّْ        ّْ   // Sukun Shadda > Shadda Sukun
 
 // Specific glyphs into standard symbols
+      ہ       ه   // Heh goal (Urdu; Indo-Pak Quran spelling) > Heh
+      ھ       ه   // Heh doachashmee (Urdu; Indo-Pak Quran spelling) > Heh
+      ِٖ      ِي   // Kasra + subscript alef > Kasra Yeh
+      ٖ       ِي   // Subscript alef (Indo-Pak Quran spelling: long i) > Kasra Yeh
+      آء      اء   // Alef madda before hamza: madd (Indo-Pak Quran spelling, e.g. جَآءَ) > Alef Hamza
+      ی       ي   // Farsi yeh (Indo-Pak Quran spelling) > Yeh
+      ک       ك   // Keheh (Indo-Pak Quran spelling) > Kaf
+      ۃ       ة   // Teh marbuta goal (Indo-Pak Quran spelling) > Teh marbuta
       ٔ       ء   // Hamza above > Hamza
       ٕ       ء   // Hamza below > Hamza
 
@@ -532,6 +540,10 @@
           ُ (CC_      =u
       F)  ُ (CC_      =u.
      FG)  ُ (CC_      =u.
+          ٰي (_       a:  // superscript alef + final yeh (Indo-Pak Quran spelling of alef maksura)
+      F)  ٰي (_       a.:
+     FG)  ٰي (_       a.:
+          ًي (_       a   // fathatan + final yeh (Indo-Pak Quran spelling of alef maksura)
           ٰ           a:  // superscript alef
       F)  ٰ           a.: // superscript alef after thick consonant
      FG)  ٰ           a.: // superscript alef after thick consonant and shadda

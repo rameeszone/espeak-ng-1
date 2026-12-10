@@ -1,4 +1,4 @@
-# Where each file of the app's voice data (espeakdata.zip) comes from, release 2.8.7
+# Where each file of the app's voice data (espeakdata.zip) comes from, release 2.8.8
 #
 # Every file below is rebuilt byte for byte by redzoc-data/build-data.sh from this
 # branch and upstream eSpeak NG's tag 1.52.0 (https://github.com/espeak-ng/espeak-ng/tree/1.52.0).
@@ -41,7 +41,7 @@ eo_dict	dict compiler=this source=this
 es_dict	dict compiler=this source=1.52.0 emoji=this
 et_dict	dict compiler=this source=this
 eu_dict	dict compiler=this source=this
-fa_dict	dict compiler=this source=1.52.0 emoji=redzoc-data no-extra
+fa_dict	dict compiler=this source=1.52.0 emoji=this no-extra
 fi_dict	dict compiler=this source=this
 fr_dict	dict compiler=this source=1.52.0 emoji=this
 ga_dict	dict compiler=this source=this
@@ -249,7 +249,7 @@ qu_dict	dict compiler=1.52.0 source=this
 quc_dict	dict compiler=this source=this
 qya_dict	dict compiler=this source=this
 ro_dict	dict compiler=this source=this
-ru_dict	dict compiler=this source=1.52.0 emoji=redzoc-data no-extra
+ru_dict	dict compiler=this source=1.52.0 emoji=this no-extra
 sd_dict	dict compiler=1.52.0 source=this
 shn_dict	dict compiler=1.52.0 source=this
 si_dict	dict compiler=1.52.0 source=this

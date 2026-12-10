@@ -293,7 +293,7 @@ $	dOl@r
 
 
 // Questions
-क्या	$u $pause	// interrogative particle
+क्या	kj'a:	$u $pause	// interrogative particle; a single k (2026-11: a doubled k sounded like a pause)
 
 
 // Conjunctions
@@ -324,75 +324,26 @@ $	dOl@r
 रही 	$u	// rahī
 
 
-// Exceptions
-क्रिकेट        kr'IkIt
-सायबर        s'aIb@r
-राष्ट्रपति	ra:Stra'pati
-प्रघानमंत्री	pradha:n'man'tri
-कुलपति	kul'pati
-कुलदेवी	kul'devi
-भाईचारा	bha:i'cha:ra:
-महाराज	maha:ra:J
-महारानी	maha:ra:ni
-महादेव	maha:'dev
-रामराज्य़	ra:m:ra:J'Jja
-अक्षरमाला	ak'shar'ma:la:
-प्रजापति	praJa:pati
-पूँजीपति	pu~Ji'pati
-पँजीकरऩ	pan'Ji'karan
-पालनहारा	pa:lan'ha:ra:
-मूलमंत्र	mul'man'tra
-झोलझाल	Jho'lJha:l
-सुखदाता	su'kh'da:ta:
-गजपति	gaJ'pati
-य़ुघ्दविराम	j:u'dh:'vi'ra:m
-महासंग्राम	maha:san'gra:m
-महापति	maha:'pati
-पतीदेव	pati'dev
-सीताराम	sIta:ra:m
-अंजनीपुत्र	anjan'Iput:'ra
-महाबलि	maha:bali
-श्रमदान	Sram'da:n
-रक्तदान	rak'tda:n
-रेलगाड़ी	rel'ga:rI
-बैलगाड़ी	bE:el'ga:rI
-नौकरशाही nau'kar'Sa:hI	
-नौकरशाह	nau'kar'Sa:h
-प्रतिपल	pra'ti'pal
-हलचल	hal'cal
-कालचक्र	ka:l'cak'ra
-हरदम	har'dam
-नीलकंठ	nIl'ka'nt.#
-इन्द्रजीत	In'dra'JIt
-कुलदेवता	kUl'de:v'ta:
-अत्ममंथन	atm'aman'than
-थलसेना	thal'sena:
-वाय़ुसेना	wa:u:'sena:
-सेनापति	sena:pati
-वरमाला	va'Rma:la:
-जय़माला	Jaj'ma:la:
-भूतप्रेत	bhut'pret
-भूतकाल	bhUt'ka:l
-मदीरापान	madira:pa:n
-रिश्तेनाते	ris'te'na:te
-राजमाता	Ra:J'ma:ta:
-भाग्य़शाली	bha:gja'Sa:lI
-खुशकिस्मत khUSki'smat
-गुरुनानक	guru'na:nak
-दीपमाला	dIp'ma:la:
-दीपशिखा	dIp'Sikha
-बलशाली	val'Sa:lI
-चन्द्रशेखर	can'dra'Sekhar
-चद्रकान्ता	can'dra'ka:nta:
-महाभारत	maha:bha:rat
-महासागर	maha:sa:gar
-प्राचीनकाल pra:cIn'ka:l
-राशीफल	ra:Si'fal
-परमवीर	param'vIr
-बुध्दिमति	bud'dhi'mati
-सुमति	suma'ti
-मतदान	mat'da:n
-मतदाता	mat'da:ta:
+// Exceptions (from eSpeak NG 1.48.03, 2014), rewritten in Hindi phonemes
+// (2026-11): the short a of compound words, which the rules place wrongly.
+// The entries the rules already read correctly were removed.
+सायबर	s'aIb@r
+राष्ट्रपति	r'a:s.t.r@2p@tI
+कुलपति	k'Ulp@tI
+प्रजापति	pr@2J'a:p@tI
+पूँजीपति	pu~J'i:p@tI
+गजपति	g'VJp@tI
+महापति	m@H'a:p@tI
+सेनापति	se:n'a:p@tI
+सुमति	s'Um@tI
+महाबलि	m@H'a:b@lI
+मूलमंत्र	m,u:lm'Vntr@-
+महासंग्राम	m,@Ha:s@Ngr'a:m
+रक्तदान	r,@2ktd'a:n
+हलचल	H'Vlc@l
+कालचक्र	k,a:lc'Vkr@-
+हरदम	H'Vrd@m
+नीलकंठ	n,i:lk'Vn.t.#
 लखनऊ	 l'Vk#n'@u
 
 // Vowel signs (matras) and halant read on their own, for example while typing
@@ -472,6 +423,15 @@ $	dOl@r
 नामंजूर	n,a:m@n^J'u:r
 सुरक्षाघरों	s,U*@kS'a:g#@r,o~:
 उष्णकटिबंधीय	,Us.n.@k@t.Ib@nd#'i:j
+उष्णकटिबन्धीय	,Us.n.@k@t.Ib@nd#'i:j
+कटिबंधीय	k@t.Ib@nd#'i:j
+कटिबन्धीय	k@t.Ib@nd#'i:j
+उपोष्णकटिबंधीय	Up,o:s.n.@k@t.Ib@nd#'i:j
+उपोष्णकटिबन्धीय	Up,o:s.n.@k@t.Ib@nd#'i:j
+उष्णकटिबंध	,Us.n.@k@t.Ib'Vnd#
+उष्णकटिबन्ध	,Us.n.@k@t.Ib'Vnd#
+प्रबंधीय	pr,@2b@nd#'i:j
+प्रबन्धीय	pr,@2b@nd#'i:j
 पुनर्निर्धारित	p,Un@rnI*d#'a:*It
 पुनर्निर्वाचन	p,Un@rnIrv'a:c@n
 सुरक्षाबल	s,U*@kS'a:b@l
@@ -485,3 +445,39 @@ $	dOl@r
 // खिंच-: ञ, as a Hindi tester chose (Version 3, November 2026); the rule above covers the other forms.
 खिंचना	k#'In^cn,a:
 खिंचाव	k#In^c'a:v
+
+// Hindi tester (2026-11): exact words; the rules for these patterns wait for a second Hindi speaker.
+// Final anusvara after a consonant: म, and अ kept (not ऍ).
+स्वयं	sv'Vj@3m
+अहं	'VH@m
+एवं	'e:v@m
+वयं	v'Vj@3m
+// क्य at the start of a word: a single k.
+क्यों	kj'o~:
+क्योंकि	kj'o~:kI
+// The a kept before the vowel letters ए and ई.
+रुपए	r'Up@,e:
+रूपए	r'u:p@,e:
+वाकई	v'a:k@,i
+वाक़ई	v'a:q@,i
+कतई	k'Vt@,i
+दुबई	d'Ub@,i
+क़लई	q'Vl@,i
+// Final -अय after a joined consonant or anusvara: no extra a before it.
+संशय	s'VnS,Ej
+संचय	s'Vn^c,Ej
+निर्णय	n'Irn.,Ej
+अक्षय	'VkS,Ej
+निश्चय	n'ISc,Ej
+संजय	s'Vn^J,Ej
+आश्रय	'a:Sr,Ej
+समन्वय	s@m'Vnv,Ej
+विस्मय	v'Ism,Ej
+विक्रय	v'Ikr,Ej
+अपव्यय	Vp'Vvj,Ej
+// Final व after a joined consonant: a short a so the व is heard.
+विश्व	v'ISv@
+ऊर्ध्व	'u*d#v@
+पार्श्व	p'a:rSv@
+घनत्व	g#@n'Vtv@
+दायित्व	da:j'Itv@

@@ -1136,6 +1136,7 @@ $textmode
 🛐	verski objekat							// [1F6D0]
 🛑	znak stop							// [1F6D1]
 🛒	kolica za kupovinu						// [1F6D2]
+🛘	odron							// [1F6D8]
 🛠	čekić i francuski ključ						// [1F6E0] text|emoji
 🛡	štit								// [1F6E1] text|emoji
 🛢	bure nafte							// [1F6E2] text|emoji
@@ -1635,6 +1636,14 @@ $textmode
 7️⃣	taster: 7							// [0037 FE0F 20E3]
 8️⃣	taster: 8							// [0038 FE0F 20E3]
 9️⃣	taster: 9							// [0039 FE0F 20E3]
+
+// 1FA70..1FAFF : Symbols and Pictographs Extended-A
+🪊	trombon							// [1FA8A]
+🪎	kovčeg s blagom						// [1FA8E]
+🫈	dlakavo stvorenje					// [1FAC8]
+🫍	orka							// [1FACD]
+🫪	iskrivljeno lice						// [1FAEA]
+🫯	oblak tuče						// [1FAEF]
 
 // Emoji ZWJ Sequence: Family
 

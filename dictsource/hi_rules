@@ -14,6 +14,9 @@
 // stop consonants (क to म): an anusvara before them is the nasal of the same row
 .L01 क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न प फ ब भ म
 
+// consonant letters only (C also has ं and ः): for the -पति rule
+.L02 क ख ग घ ङ च छ ज झ ञ ट ठ ड ढ ण त थ द ध न ऩ प फ ब भ म य र ऱ ल ळ ऴ व श ष स ह क़ ख़ ग़ ज़ ड़ ढ़ फ़ य़
+
 
 .replace
  ०	0
@@ -129,6 +132,8 @@
 // Vowel Signs
 
 .group ा
+        // कालचक्र in all its forms: light stress on काल, as in the entry (2026-11)
+        क) ा (लचक्र        ,a:
 ा	#X2a:
    C) ा      a:
 C)        ाँ         a~
@@ -146,6 +151,9 @@ C)        ि (ंस      I         // हिंसा: as हिन्सा
 ख)       िं (च      ,In^      // खिंचाव, खिंचवाना, खिंची: ञ (a Hindi tester, November 2026)
 
 .group ी
+        // नीलकंठ in all its forms: light stress on नील, as in the entry (2026-11)
+        न) ी (लकंठ        ,i:
+        न) ी (लकण्ठ        ,i:
 ी	#X2i:
 C)        ी          i:
 C)        ी (ंद्र    i:        // रवींद्र: as रवीन्द्र
@@ -168,6 +176,9 @@ C)        ुं (गे_    u~
 C)        ुँ (_      u~
 
 .group ू
+        // मूलमंत्र in all its forms: light stress on मूल, as in the entry (2026-11)
+        म) ू (लमंत्र        ,u:
+        म) ू (लमन्त्र        ,u:
 ू	#X2u:
 C)        ू          u:
 C)        ूँ         u~
@@ -253,6 +264,18 @@ C)        ॣ          l-:
 // Consonants
 
 .group क
+        // नीलकंठ: the stress stays on कंठ (2026-11)
+        नील) क (ंठ        k'V
+        नील) क (ण्ठ        k'V
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        कार्य) क (र्त        k@
+        भू) क (ंपीय        k@
+        जांच) क (र्त        k@
+        नि) क (म्मेपन        k@
+        अ) क (स्मात        k@
+        साक्षात्कार) क (र्त        k@
+        उष्ण) क (टिबंधीय        k@
+        आपूर्ति) क (र्त        k@
         क          kV
         क (B       k
         क (्य      k:
@@ -289,6 +312,12 @@ C)        ॣ          l-:
      ्) ङ (_       N@
 
 .group च
+        // हलचल in all its forms: the a of च is kept (2026-11)
+        हल) च (ल        c@
+        // कालचक्र: the stress stays on चक्र (2026-11)
+        काल) च (क्र        c'V
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        पुनर्निर्वा) च (न        c@
         च          cV
         च (B       c
      खिं) च (C       c         // खिंचवाना, खिंचना: no short a after ञ्च
@@ -308,6 +337,8 @@ C)        ॣ          l-:
         छ (B       c#
 
 .group ज
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        रा) ज (स्थान        J@3
         ज          JV
         ज (B       J
         ज़         zV
@@ -369,11 +400,15 @@ C)        ॣ          l-:
         ढ़ (B      r.h       // nukta
 
 .group ण
+        // गणपति in all its forms: the a of ण is kept, ga-na-pa-ti (2026-11)
+        ग) ण (पति        n.@
         ण          n.V
         ण (B       n.
      ्) ण (_       n.@
 
 .group त
+        // रक्तदान in all its forms: no a after त (2026-11)
+        रक्) त (दान        t
         त          tV
         त (B       t
         त (्य      t:
@@ -406,6 +441,15 @@ C)        ॣ          l-:
         ध (B       d#
 
 .group न
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        पु) न (र्निर्माण        n@
+        पु) न (र्विचार        n@
+        पु) न (र्जीवित        n@
+        पु) न (र्वास        n@
+        पु) न (र्स्थापित        n@
+        पु) न (र्वित्त        n@
+        पु) न (र्निर्धारित        n@
+        पु) न (र्निर्वाचन        n@
         न          nV
         न (B       n
      ्) न (_       n@
@@ -416,6 +460,27 @@ C)        ॣ          l-:
         ऩ          n:        // should this be a long [n] ?
 
 .group प
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        अ) प (ंजीकृत        p@
+        उ) प (न्यास        p@
+        निकम्मे) प (न        p@
+        // उपसभापति: no vowel after प, as in "upsabhapati" (a Hindi tester, 2026-11)
+        उ) प (सभापति        p
+        // -पति ("lord", "husband") ending a compound: its short a is kept, and
+        // the a before it can drop: सभापति, उद्योगपति, करोड़पति, राष्ट्रपतियों (2026-11).
+        // Unstressed a, not @: @ (flag1) would also keep the a before it ("arabapati").
+        // Only after a vowel or a consonant letter: after ् or ं (वनस्पति, दंपति) and at
+        // the word start (पति, पतित) the default rule stays.
+        Y) प (ति_        p%a
+        L02) प (ति_        p%a
+        Y) प (तियों_        p%a
+        L02) प (तियों_        p%a
+        Y) प (तियाँ_        p%a
+        L02) प (तियाँ_        p%a
+        Y) प (तियां_        p%a
+        L02) प (तियां_        p%a
+        Y) प (तियो_        p%a
+        L02) प (तियो_        p%a
         प          pV
         प (B       p
         प (्य      p:
@@ -430,6 +495,11 @@ C)        ॣ          l-:
         फ़ (B      f
 
 .group ब
+        // महाबलि in all its forms: the a of ब is kept (2026-11)
+        महा) ब (लि        b@
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        उष्णकटि) ब (ंधीय        b@2
+        सुरक्षा) ब (ल        b@
         ब          bV
         ब (B       b
 
@@ -438,6 +508,18 @@ C)        ॣ          l-:
         भ (B       b#
 
 .group म
+        // सुमति in all its forms: the a of म is kept (2026-11)
+        सु) म (ति        m@
+        // मूलमंत्र: the stress stays on मंत्र once the a of ल is gone (2026-11)
+        मूल) म (ंत्र        m'V
+        मूल) म (न्त्र        m'V
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        न) म (स्कार        m@
+        च) म (त्कार        m@
+        इ) म (र्जेंस        m@
+        च) म (त्कारिक        m@
+        स) म (स्थानिक        m@
+        ना) म (ंजूर        m@
         म          mV
         म (B       m
      ्) म (_       m@
@@ -445,12 +527,28 @@ C)        ॣ          l-:
     न्) म (_       m         // n +virama
 
 .group य
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        स्व) य (ंसेवक        j@3
         य          jV
         य (B       j
      C) य (_       Ej     // [Ej] not [@j]
      ्) य (_       j@
 
 .group र
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        पु) र (स्कार        r@2
+        ति) र (स्कार        r@2
+        गि) र (फ्तार        r@
+        गि) र (फ़्तार        r@2
+        गि) र (फ़्तार        r@2
+        सु) र (क्षात्मक        r@
+        नि) र (स्त्रीकरण        r@2
+        निरस्त्रीक) र (ण        r@2
+        आत्म) र (क्ष        r@
+        चि) र (स्थाय        r@2
+        चि) र (ंजीव        r@2
+        सु) र (क्षाघर        r@
+        सु) र (क्षाबल        r@
         र          rV
         र (B       r
         र (_       r
@@ -462,6 +560,17 @@ C)        ॣ          l-:
      ्) ऱ (_       r@
 
 .group ल
+        // the short a of the 2014 compounds in all their forms (2026-11):
+        // none after the first part (मूलमंत्रों, कालचक्रों, नीलकंठों, हलचलों)
+        मू) ल (मंत्र        l
+        मू) ल (मन्त्र        l
+        का) ल (चक्र        l
+        नी) ल (कंठ        l
+        नी) ल (कण्ठ        l
+        ह) ल (चल        l
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        ा) ल (ंकार        l@2
+        अ) ल (ंकार        l@
         ल          lV
         ल (B       l
      ्) ल (_       l@
@@ -477,6 +586,11 @@ C)        ॣ          l-:
      ्) ऴ (_       l.@
 
 .group व
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        स्वयंसे) व (क        v@
+        पूर्व) व (र्त        v@
+        गुण) व (त्तापूर्ण        v@
+        गुण) व (त्तायुक्त        v@
         व          vV
         व (B       v
 // 3     _) व          wV
@@ -486,6 +600,8 @@ C)        ॣ          l-:
 // 5     ्) व (_       w@
 // 1 deleted
 .group श
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        सर्व) श (क्तिमान        S@
         श          SV
         श (B       S
 
@@ -494,6 +610,21 @@ C)        ॣ          l-:
         ष (B       s.
 
 .group स
+        // the short a kept in all forms: महासंग्राम, उपसभापति (2026-11)
+        महा) स (ंग्राम        s@2
+        उप) स (भापति        s@2
+        // short a kept in all forms of words checked with a Hindi tester (2026-11)
+        प) स (ंदीद        s@
+        अनु) स (ंधान        s@2
+        अ) स (ंतोष        s@
+        नर) स (ंहार        s@2
+        अ) स (ंतुष्ट        s@
+        अनु) स (न्धान        s@2
+        अ) स (ंवेदनशील        s@
+        अ) स (ंवैधानिक        s@
+        आत्म) स (ंतुष्ट        s@
+        अ) स (म्मान        s@
+        वाद्य) स (ंगीत        s@
         स          sV
         स (B       s
 
