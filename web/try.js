@@ -250,14 +250,14 @@
     $(input.id + "-value").textContent = input === rate ? input.value + " wpm" : input.value + "%";
   }
 
-  var sample = $("tts-sample");
-  if (sample) {
-    sample.addEventListener("click", function () {
-      text.value = sample.getAttribute("data-sample");
+  // "Try a sample" and the sentence buttons on language pages: any button with data-sample.
+  Array.prototype.forEach.call(document.querySelectorAll("button[data-sample]"), function (button) {
+    button.addEventListener("click", function () {
+      text.value = button.getAttribute("data-sample");
       updateCount();
       announce("Sample text added. Press Play to hear it.");
     });
-  }
+  });
 
   text.addEventListener("input", updateCount);
   [language, variant, rate, pitch, volume].forEach(function (control) {
